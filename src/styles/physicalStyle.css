@@ -1,0 +1,201 @@
+/* Main Container */
+.physical-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Title */
+.physical-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #143B7D;
+}
+
+.physical-description {
+    color: #6B7280;
+    margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* Weight Display */
+.weight-display {
+    height: 80px;
+    border-radius: 20px;
+    background: linear-gradient(135deg,
+            rgba(104, 104, 249, 0.05),
+            rgba(244, 116, 46, 0.05));
+    border: 1px solid rgba(104, 104, 249, 0.12);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.weight-input-display {
+    width: 130px;
+    border: none;
+    outline: none;
+    background: transparent;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 800;
+
+    color: #143B7D;
+}
+
+.weight-input-display::-webkit-inner-spin-button,
+.weight-input-display::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.weight-unit {
+    font-size: 1.8rem;
+    color: #F4742E;
+    font-weight: 600;
+}
+
+/* Slider */
+.slider-wrapper {
+    margin-bottom: 12px;
+    padding: 0 8px;
+}
+
+/* Ratti Card */
+.ratti-card {
+    background: linear-gradient(135deg,
+            rgba(244, 116, 46, 0.08),
+            rgba(104, 104, 249, 0.06));
+    border: 1px solid rgba(244, 116, 46, 0.15);
+
+    border-radius: 18px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+}
+
+.ratti-title {
+    font-size: 14px;
+    color: #6B7280;
+}
+
+.ratti-value {
+    margin-top: 6px;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #F4742E;
+}
+
+/* Button */
+.generate-btn {
+    height: 54px;
+    border: none;
+    border-radius: 16px;
+
+    background: #F4742E;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(244, 116, 46, 0.3);
+}
+
+/* Adjust sizes for larger viewports */
+@media (min-height: 700px) {
+    .weight-display {
+        height: 90px;
+    }
+
+    .ratti-card {
+        padding: 14px;
+    }
+}
+
+/* Back Button */
+.physical-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: fit-content;
+    padding: 12px 22px;
+
+    border-radius: 999px;
+    border: 1.5px solid rgba(104, 104, 249, 0.25);
+
+    background: #ffffff;
+    color: #6868F9;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 15px rgba(104, 104, 249, 0.08);
+}
+
+.physical-back-btn:hover {
+    background: rgba(104, 104, 249, 0.06);
+    border-color: #6868F9;
+    box-shadow: 0 10px 25px rgba(104, 104, 249, 0.15);
+}
+
+.physical-back-btn:active {
+    transform: translateY(0);
+}
+
+/* Continue Button */
+.physical-continue-btn {
+    width: 100%;
+    height: 58px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: linear-gradient(135deg,
+            #F4742E 0%,
+            #ff8d4d 100%);
+
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 12px 30px rgba(244, 116, 46, 0.25);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.physical-continue-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 18px 35px rgba(244, 116, 46, 0.35);
+}
+
+.physical-continue-btn:active {
+    transform: translateY(0);
+}
+
+.physical-continue-btn::after {
+    content: "✨";
+    font-size: 18px;
+}

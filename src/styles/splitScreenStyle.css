@@ -1,0 +1,155 @@
+/* ===================================
+   GLOBAL LAYOUT
+=================================== */
+
+html,
+body,
+#root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ===================================
+   SPLIT SCREEN LAYOUT
+=================================== */
+
+.split-layout {
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* ===================================
+   LEFT PANEL
+=================================== */
+
+.split-left {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+/* ===================================
+   RIGHT PANEL
+=================================== */
+
+.split-right {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 24px 48px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+}
+
+/* ===================================
+   CHILD PAGE WRAPPER
+=================================== */
+
+.split-right>* {
+    width: 100%;
+    max-width: 540px;
+    min-height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ===================================
+   SCROLLBAR HIDE
+=================================== */
+
+.split-layout::-webkit-scrollbar,
+.split-left::-webkit-scrollbar,
+.split-right::-webkit-scrollbar {
+    display: none;
+}
+
+.split-layout,
+.split-left,
+.split-right {
+    scrollbar-width: none;
+}
+
+/* ===================================
+   LAPTOP
+=================================== */
+
+@media (max-width: 1200px) {
+    .split-right {
+        padding: 24px 36px;
+    }
+
+    .split-right>* {
+        max-width: 500px;
+    }
+}
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media (max-width: 992px) {
+    .split-layout {
+        grid-template-columns: 45% 55%;
+    }
+
+    .split-right {
+        padding: 20px 28px;
+    }
+
+    .split-right>* {
+        max-width: 480px;
+    }
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media (max-width: 768px) {
+    .split-layout {
+        grid-template-columns: 1fr;
+        height: 100vh;
+    }
+
+    .split-left {
+        display: none;
+    }
+
+    .split-right {
+        width: 100%;
+        height: 100vh;
+        padding: 20px;
+    }
+
+    .split-right>* {
+        max-width: 100%;
+    }
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media (max-width: 480px) {
+    .split-right {
+        padding: 16px;
+    }
+}

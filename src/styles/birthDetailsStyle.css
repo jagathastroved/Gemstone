@@ -1,0 +1,146 @@
+/* Main Container */
+.birth-details-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Content */
+.birth-content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Back Button */
+.birth-back-btn {
+    width: fit-content;
+    padding: 12px 22px;
+
+    border-radius: 999px;
+    border: 1.5px solid rgba(104, 104, 249, 0.2);
+
+    background: #ffffff;
+    color: #6868F9;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.birth-back-btn:hover {
+    background: rgba(104, 104, 249, .06);
+    border-color: #6868F9;
+    transform: translateY(-2px);
+}
+
+/* Title */
+.birth-title {
+    color: #143B7D;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.birth-description {
+    color: #6B7280;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Field */
+.birth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.birth-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #143B7D;
+}
+
+/* Input */
+.birth-input {
+    width: 100%;
+    height: 56px;
+
+    border-radius: 14px;
+    border: 1px solid rgba(104, 104, 249, 0.15);
+
+    background: #ffffff;
+    color: #143B7D;
+
+    padding: 0 16px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: all .25s ease;
+}
+
+.birth-input:focus {
+    outline: none;
+    border-color: #6868F9;
+    box-shadow: 0 0 0 4px rgba(104, 104, 249, 0.12);
+}
+
+/* Native Date & Time Icon */
+.birth-input::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: .8;
+}
+
+/* Hint */
+.birth-hint {
+    color: #9CA3AF;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Continue Button */
+.birth-continue-btn {
+    width: 100%;
+    height: 58px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: linear-gradient(135deg,
+            #F4742E 0%,
+            #FF8D4D 100%);
+
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all .3s ease;
+
+    box-shadow: 0 12px 25px rgba(244, 116, 46, .25);
+}
+
+.birth-continue-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 35px rgba(244, 116, 46, .35);
+}
+
+/* Viewport Friendly */
+@media (max-height: 800px) {
+    .birth-content {
+        gap: 14px;
+    }
+
+    .birth-input {
+        height: 52px;
+    }
+}

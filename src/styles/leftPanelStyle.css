@@ -1,0 +1,149 @@
+.left-panel {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg,
+            #143B7D 0%,
+            #1b4b9a 100%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.left-panel-stars {
+    position: absolute;
+    inset: 0;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+
+.left-panel-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 420px;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.astro-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    background: rgba(104, 104, 249, 0.15);
+    border: 1px solid rgba(104, 104, 249, 0.3);
+
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #F4742E;
+}
+
+.left-panel-gem {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 0 30px rgba(255, 255, 255, 0.15),
+        0 0 60px rgba(255, 255, 255, 0.1);
+
+    animation: floatGem 4s ease-in-out infinite;
+}
+
+.left-panel-title {
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+
+    margin-bottom: 16px;
+}
+
+.left-panel-desc {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+    /* line-height: 1.7; */
+}
+
+.left-panel-desc p {
+    margin-bottom: 12px;
+}
+
+@keyframes floatGem {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-height: 750px) {
+    .left-panel-gem {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 14px;
+    }
+
+    .left-panel-title {
+        font-size: 1.6rem;
+        margin-bottom: 10px;
+    }
+
+    .left-panel-desc {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .astro-badge {
+        margin-bottom: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .left-panel {
+        height: auto;
+        min-height: 300px;
+        padding: 30px 20px;
+    }
+
+    .left-panel-gem {
+        width: 90px;
+        height: 90px;
+    }
+
+    .left-panel-title {
+        font-size: 1.5rem;
+    }
+}
